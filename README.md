@@ -1,6 +1,6 @@
 # Exzellent Gruppe web family
 
-Shared base for exzellentgruppe.de, zellingo.com and rrrgruppe.de (and their subdomains).
+Shared base for exzellentgruppe.de, zellingo.de and rrrgruppe.de (and their subdomains).
 Spec: https://claude.ai/artifact/1rQBk8wyij4QMfCviStxtp
 
 - `tokens/family.css` — the shared skeleton: spacing, type scale, grid, focus, reduced motion.
